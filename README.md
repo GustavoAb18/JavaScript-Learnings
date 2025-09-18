@@ -11,4 +11,4 @@ Aprendizados de JavaScript na HTML
 ---
 
 # DevLogs
-1. 16/09: Aprendendo sobre substituição do `substitute()` em uma HTML.
+1. Still to be added..
